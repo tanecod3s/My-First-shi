@@ -1,6 +1,6 @@
 # My First Shi
 
-This is a small repo I'm using to practice the Git and GitHub worfklow: cloning, branching, committing, and opening pull reqeusts.
+This is a small repo I'm using to practice the Git and GitHub workflow: cloning, branching, committing, and opening pull requests.
 
 ## Getting Started
 
